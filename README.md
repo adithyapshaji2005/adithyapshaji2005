@@ -43,14 +43,6 @@
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adithyapshaji2005&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adithyapshaji2005&layout=compact&theme=github_dark)
-
----
-
 ## 📫 Connect with Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/adithya-p-shaji
