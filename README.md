@@ -46,7 +46,7 @@
 ## 📫 Connect with Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/adithya-p-shaji
-- 💻 GitHub: https://github.com/adithyapshaji2005
+- 💻 GitHub: https://github.com/adithyapshaji
 
 ---
 
